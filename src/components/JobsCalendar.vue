@@ -21,9 +21,9 @@ import { reactive, ref } from 'vue'
 import { useRouter } from 'vue-router'
 import { CalendarView, CalendarViewHeader } from 'vue-simple-calendar'
 
-import '../../node_modules/vue-simple-calendar/dist/css/default.css'
-import '../../node_modules/vue-simple-calendar/dist/css/holidays-us.css'
-import '../../node_modules/vue-simple-calendar/dist/style.css'
+import 'vue-simple-calendar/dist/css/default.css'
+import 'vue-simple-calendar/dist/css/holidays-us.css'
+import 'vue-simple-calendar/dist/vue-simple-calendar.css'
 
 const router = useRouter()
 const { jobs } = defineProps({
