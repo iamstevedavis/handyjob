@@ -19,7 +19,7 @@
 <script setup lang="ts">
 import type { IJobGear } from '@/services/types'
 
-const props = defineProps({
+defineProps({
   gear: {
     type: Array<IJobGear>,
     required: true

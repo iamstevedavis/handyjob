@@ -16,7 +16,7 @@
 </template>
 
 <script setup lang="ts">
-const props = defineProps({
+defineProps({
   images: {
     type: Array<{ imageUrl: string }>,
     required: true
