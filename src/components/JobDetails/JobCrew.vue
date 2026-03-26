@@ -21,7 +21,7 @@
 <script setup lang="ts">
 import type { IUser } from '@/services/types'
 
-const props = defineProps({
+defineProps({
   jobCrew: {
     type: Array<IUser>,
     required: true

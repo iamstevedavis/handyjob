@@ -32,7 +32,7 @@
 import type { IJob } from '@/services/types'
 import type { PropType } from 'vue'
 
-const props = defineProps({
+defineProps({
   job: {
     type: Object as PropType<IJob>,
     required: true

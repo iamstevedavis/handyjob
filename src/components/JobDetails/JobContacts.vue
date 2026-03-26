@@ -19,7 +19,7 @@
 <script setup lang="ts">
 import type { IJobContact } from '@/services/types'
 
-const props = defineProps({
+defineProps({
   jobContacts: {
     type: Array<IJobContact>,
     required: true
